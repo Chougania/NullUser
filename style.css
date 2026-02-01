@@ -1,0 +1,10 @@
+body {
+  background:#0d0d0d;
+  color:#e0e0e0;
+  font-family:system-ui;
+  padding:20px;
+}
+h1 { font-weight:700; }
+.subtitle { opacity:0.6; margin-bottom:20px; }
+.msg { background:#161616; padding:12px; margin-bottom:10px; border-left:3px solid #333; }
+.author { color:#7aa2f7; font-weight:bold; }
